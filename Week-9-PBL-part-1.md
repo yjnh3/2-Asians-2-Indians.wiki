@@ -13,4 +13,6 @@
 GPA calculator: Use front end(HTML) code to get the inputs working. Use Java code(to get the algorithms) & the controller working as well. 
 To do list: Front end(HTML & JS) to get the design & java(to get the functionality) 
 
+### How it fits in 
+It relates to the theme of helping students: GPA calculators help them, a to do list will help them be organized, and tutorials are helpful for students as well! 
 
