@@ -8,6 +8,5 @@ Classes incorporated in the database
 3. JournalJPA.java -> an interface, extends the core JPARepository java class, allows for searching of the database using native SQL queries
 4. JournelSQL.java -> creates an object of JournalJPA and uses it to create methods like save, delete, listAll, etc. Essentially the parent functionality for every JournalEntry object
 5. JournalDBController.java -> connects to the database
-[9:08 PM]
 6. /controllers/JournalsBackendControllers -> puts all of the above into "one", has the API endpoints for saving, creating, deleting, updating, etc. Essentially this is where, if it all worked, the html would call the api points and allow for the database  to be used
 
