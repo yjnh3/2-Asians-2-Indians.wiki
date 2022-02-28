@@ -4,12 +4,12 @@ We will use AWS to deploy.
 
 To Update Deployed Website With Newly Pushed Changes:
 
-- Stop service file: sudo systemctl stop 2-Asians-2-Indians
-- Stop main project: sudo stop /home/ubuntu/2-Asians-2-Indians/target/serving-web-content-0.0.1-SNAPSHOT.jar
-- Pull changes: cd 2-Asians-2-Indians | sudo git pull
-- Start project maven again: sudo mvn package
-- Rebuild main project: sudo java -jar /home/ubuntu/2-Asians-2-Indians/target/serving-web-content-0.0.1-SNAPSHOT.jar
-- Restart service file: sudo systemctl start 2-Asians-2-Indians
+1. **Stop service file**: sudo systemctl stop 2-Asians-2-Indians
+2. **Stop main project**: sudo stop /home/ubuntu/2-Asians-2-Indians/target/serving-web-content-0.0.1-SNAPSHOT.jar
+3. **Pull changes**: cd 2-Asians-2-Indians | sudo git pull
+4. **Start project** maven again: sudo mvn package
+5. **Rebuild main project**: sudo java -jar /home/ubuntu/2-Asians-2-Indians/target/serving-web-content-0.0.1-SNAPSHOT.jar
+6. **Restart service file**: sudo systemctl start 2-Asians-2-Indians
 
 ## AWS Setup
 
